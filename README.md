@@ -11,7 +11,7 @@ Run it in this folder, then open http://localhost:8000.
 ## To add later
 
 - **Booking link.** In `index.html`, the closing button is a phone link for now. With a booking
-  link it becomes "Pick a time to talk", followed by "or call or text 407-280-5115".
+  link it becomes "Pick a time to talk", followed by "or call or text 407-815-5817".
 - **Contact email.** In `privacy/index.html`, deletion requests go to the phone number for now.
 
 ## Changing the test map
