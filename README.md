@@ -19,3 +19,9 @@ Run it in this folder, then open http://localhost:8000.
 Each `<span>` in `.map` is one question. A missed one carries its skill as a class
 (`linear`, `punctuation` or `words`). If the counts change, update the button labels
 and the map's `aria-label` too.
+
+## After changing the CSS or JavaScript
+
+Change the `?v=` value on `site.css` or `site.js` in `index.html` and `privacy/index.html`.
+Without that, returning visitors can get the new page with the old styling. For the same
+reason, give a replaced image a new file name.
